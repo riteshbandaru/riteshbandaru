@@ -29,14 +29,14 @@ I enjoy turning complex ideas into useful software — from intelligent retrieva
 
 ## `02 / Selected builds`
 
-<div align="center">
+| Project | What it does | Tech |
+|---|---|---|
+| [**Healthcare RAG System**](https://github.com/riteshbandaru/Role-Based-medical-Advanced-RAG-System) | Role-based medical knowledge assistant with hybrid retrieval and reranking | Python · FastAPI · LangChain · Vector DBs |
+| [**AI-Powered Quiz Platform**](https://github.com/riteshbandaru/AI-Powered-Quiz-Platform-with-CI-CD-Pipeline) | LLM-powered quiz generation with validation and automated deployment | FastAPI · LangChain · Redis · Docker · Kubernetes |
+| [**AI Anime Recommender**](https://github.com/riteshbandaru/End-to-End-Ai-Anime-Recommender-With-LLMOps) | Semantic anime recommendations with an LLMOps deployment workflow | Python · LangChain · ChromaDB · GCP |
+| [**DeepFake Detection**](https://github.com/riteshbandaru/Deep-Fake-Detection) | Deep-learning-based image/video deepfake classification | Python · PyTorch · Computer Vision |
 
-<a href="https://github.com/riteshbandaru/Role-Based-medical-Advanced-RAG-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=riteshbandaru&repo=Role-Based-medical-Advanced-RAG-System&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-<a href="https://github.com/riteshbandaru/AI-Powered-Quiz-Platform-with-CI-CD-Pipeline"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=riteshbandaru&repo=AI-Powered-Quiz-Platform-with-CI-CD-Pipeline&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-<a href="https://github.com/riteshbandaru/End-to-End-Ai-Anime-Recommender-With-LLMOps"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=riteshbandaru&repo=End-to-End-Ai-Anime-Recommender-With-LLMOps&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-<a href="https://github.com/riteshbandaru/Deep-Fake-Detection"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=riteshbandaru&repo=Deep-Fake-Detection&theme=tokyonight&hide_border=true&description_lines_count=2" /></a>
-
-</div>
+> Select a project title to open its repository.
 
 <details>
 <summary><b>More experiments & builds</b></summary>
