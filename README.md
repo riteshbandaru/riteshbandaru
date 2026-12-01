@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ritesh Bandaru — AI Engineering / Systems Builder" />
+  <img src="./hero.svg" width="100%" alt="Ritesh Bandaru — AI Engineering / Systems Builder" />
   <br />
   <a href="https://www.linkedin.com/in/riteshbandaru272005/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S%20CONNECT-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9&labelColor=111827" alt="LinkedIn" /></a>
   <a href="mailto:riteshbandaru27@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-0B1220?style=for-the-badge&logo=gmail&logoColor=FCA5A5&labelColor=111827" alt="Email" /></a>
